@@ -219,3 +219,10 @@
   .btn--sm{min-height:36px}
   #q,.picker input,.sk-row input{font-size:var(--f-md)}
 }
+
+/* 页脚版权行：全站页脚，故放在全站加载的 components 而非 site */
+.copyright{margin:var(--s-5) 0 0;padding-top:var(--s-4);border-top:1px solid var(--line);
+  font-size:var(--f-2xs);color:var(--muted);line-height:1.9}
+.copyright strong{color:var(--ink);font-weight:600}
+.copy-sep{margin:0 var(--s-2);color:var(--line)}
+@media (max-width:640px){.copy-sep{display:none}.copyright{line-height:2}}

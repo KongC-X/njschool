@@ -132,3 +132,7 @@
 html.js .cmp-add{display:flex}
 .cmp-go{font-size:var(--f-sm);font-weight:600;color:var(--accent)}
 .cmp-go[hidden]{display:none}
+
+/* 档案页署名行：跟在正文末尾，整页被搬走时这一行会一起带走 */
+.page-sign{margin:var(--s-6) 0 0;padding-top:var(--s-3);border-top:1px dashed var(--line);
+  font-size:var(--f-2xs);color:var(--muted);text-align:right;letter-spacing:.02em}

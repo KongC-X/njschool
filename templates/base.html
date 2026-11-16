@@ -12,6 +12,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{{ title }} · 南京中小学档案</title>
 <meta name="description" content="{{ desc or '南京市中小学公开信息汇编：' ~ total ~ ' 所学校档案，含施教区、招生计划、投档线与信度标注。' }}">
+<meta name="author" content="章老师">
+<meta name="copyright" content="© {{ today[:4] }} 南京中小学档案">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite",
+"name":"南京中小学档案","alternateName":"南京中小学公开信息汇编","inLanguage":"zh-CN",
+"author":{"@type":"Person","name":"章老师"},
+"description":"南京市中小学公开信息汇编：{{ total }} 所学校档案，含施教区、招生计划、投档线与信度标注"}
+</script>
 {% if canonical %}<link rel="canonical" href="{{ canonical }}">
 {% endif %}<meta property="og:site_name" content="南京中小学档案">
 <meta property="og:title" content="{{ title }} · 南京中小学档案">
@@ -143,6 +151,13 @@ try{var _t=localStorage.getItem('nj-theme');if(_t)document.documentElement.setAt
         </div>
       </div>
     </div>
+    <p class="copyright">
+      © {{ today[:4] }} 南京中小学档案 · <strong>章老师</strong>整理维护
+      <span class="copy-sep">|</span>
+      全站 {{ total }} 份档案的选编、交叉核对与撰写均为原创工作
+      <span class="copy-sep">|</span>
+      转载或引用整站数据请注明来源
+    </p>
   </div>
 </footer>
 <script src="{{ base }}assets/app.js?v={{ ver }}"></script>
